@@ -7,6 +7,9 @@ nexus_key_file = "~/.config/nexus-apikey"
 # Optional GitHub token file: anonymous use allows 60 API calls an hour, plenty for a few sources.
 # github_token_file = "~/.config/upwatch/github-token"
 
+inbox_dir = "~/src/claude-witcher-3/downloads"
+archive_dir = "~/src/claude-witcher-3/work/store/archives"
+
 [[source]]
 name = "dlss"
 type = "github-release"
@@ -39,6 +42,15 @@ format = "nexus-check"
 file = "/home/sj/src/claude-witcher-3/work/updates/nexus-check.json"
 game = "witcher3"
 tags = ["game"]
+fetch_dir = "~/src/claude-witcher-3/downloads"
+
+# Check for patches to the game itself
+[[source]]
+name = "The Witcher 3"
+type = "steam-app"
+appid = 292030
+tags = ["game"]
+status_file = "~/src/claude-witcher-3/work/updates/steam-292030.txt"
 
 # Other types:
 #   type = "github-commit"   repo = "owner/name"  branch = "main"        (newest commit on a branch)
