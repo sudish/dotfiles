@@ -117,6 +117,7 @@
 .config/Swiftpoint X1 Control Panel/
 .config/systemd/user/app-walker@autostart.service.d/
 .config/systemd/user/app-zen@.service.d
+.config/systemd/user/default.target.wants/
 .config/systemd/user/default.target.wants/padctl.service
 .config/systemd/user/default.target.wants/w3-compile.path
 .config/systemd/user/elephant.service
@@ -136,6 +137,9 @@
 .config/systemd/user/w3-compile.path
 .config/systemd/user/w3-compile.service
 .config/systemd/user/w3-compile.timer
+.config/systemd/user/w3-snapshot.path
+.config/systemd/user/w3-snapshot.service
+.config/systemd/user/w3-snapshot.timer
 .config/systemd/user/zen-memwatch.service
 .config/systemmonitorrc
 .config/tool_state
@@ -175,6 +179,7 @@
 .local/bin/usb-shutdown-guard
 .local/bin/w3-compile-watch
 .local/bin/w3-nexus-check.py
+.local/bin/w3-snapshot-watch
 .local/bin/wear-report.py
 .local/bin/zen-memwatch
 .local/share/
