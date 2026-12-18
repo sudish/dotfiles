@@ -25,12 +25,13 @@ tags = ["proton"]
 # Installed version, found from what is on disk: an install whose folder name contains the latest tag is current.
 installed_glob = "~/.local/share/Steam/compatibilitytools.d/GE-Proton*"
 
-[[source]]
-name = "cachyos-proton"
-type = "github-release"
-repo = "CachyOS/proton-cachyos"
-tags = ["proton"]
-installed_glob = "~/.local/share/Steam/compatibilitytools.d/proton-cachyos*"
+#[[source]]
+#name = "cachyos-proton"
+#type = "github-release"
+#repo = "CachyOS/proton-cachyos"
+#tags = ["proton"]
+#installed_glob = "~/.local/share/Steam/compatibilitytools.d/proton-cachyos*"
+
 # Or ask a command, e.g. the Arch package:  installed_cmd = "pacman -Q proton-cachyos"
 
 # A file that tracks more entities: the mod list the Witcher 3 layer writes (Nexus pages and GitHub repos).
@@ -58,3 +59,13 @@ status_file = "~/src/claude-witcher-3/work/updates/steam-292030.txt"
 #                            installed, `upwatch ack NAME` records the version you have)
 # For any type without a way to know the installed version, the first check records the latest version as
 # yours, and later versions show as updates until you run `upwatch ack NAME`.
+
+
+# testing
+
+[[source]]
+name = "Canary: Counter-Strike 2"
+type = "steam-app"
+appid = 730
+manifest = ""
+status_file = "~/src/claude-witcher-3/work/updates/steam-730.txt"
